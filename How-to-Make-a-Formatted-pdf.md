@@ -18,4 +18,5 @@ trips_by_mode_trend<-static_column_chart(t=trips_by_mode_no_drive, x='mode_simpl
 
 trips_by_mode_trend
 
-8. At the top of your RMD file, there should be a button that says "Knit" and you can drop-down to Knit To PDF. When you select knit to pdf, RStudio will create your pdf in an outputs subdirectory of the directory where you are working.
+8. At the top of your RMD file, there should be a button that says "Knit" and you can drop-down to Knit To PDF. When you select knit to pdf, RStudio will create your pdf in the directory where you are working. Here is an example output pdf: https://github.com/psrc/document-maker/blob/main/template/template_documentmaker.pdf
+
