@@ -1,6 +1,6 @@
 1. Pull the code from this repository https://github.com/psrc/document-maker/
 
-2. Try to build the following file to pdf: https://github.com/psrc/document-maker/blob/main/template/template_documentmaker.RMD
+2. Try to build the following file to pdf: https://github.com/psrc/document-maker/tree/main/templates/household_travel_small_example
 
 This will help make sure you have all the libraries you need to make it work.
 
