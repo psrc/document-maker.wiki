@@ -6,7 +6,7 @@ This will help make sure you have all the libraries you need to make it work.
 
 3. Next make a new directory in your local repository where you will store the files for your data story.
 
-4. In this directory, copy all the files from the template directory: https://github.com/psrc/document-maker/tree/main/template
+4. Header files and images are all stored over at: X:\DSA\shiny-uploads\images\headers, and specific files for types of stories are stored as in: X:\DSA\shiny-uploads\images\travel-studies. For example you can put images for your stories in: X:\DSA\shiny-uploads\images\travel-studies
 
 5. Build the data crunching scripts in the file data-processing-template.R (rename to your dataset). Write out the data tables you would like to use to csv, as in the data-processing-template.R code.
 
