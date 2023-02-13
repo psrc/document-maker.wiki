@@ -9,7 +9,7 @@ To start developing nicely formatted documents in R markdown, there is a few thi
 1. R ([R Core Team 2022](https://bookdown.org/yihui/rmarkdown-cookbook/installation.html#ref-R-base)) and Rstudio ([https://www.rstudio.com](https://www.rstudio.com/))
 2. R package rmarkdown 
     - To install: directly in the R console, type `install.packages("rmarkdown")`
-3. Pandoc [skip if using Rstudio as IDE, Pandoc is automatically installed along with Rstudio]
+3. Pandoc [skip if using Rstudio as IDE, Pandoc is automatically installed along with Rstudio]  
 To check if Pandoc is installed, use `rmarkdown::find_pandoc()`
 4. R package TinyTeX: TinyTex is a lightweight LaTeX distribution that is relatively small in size compared to other traditional options including MiKTeX, MacTeX, and TeX Live. TinyTex allows users to create PDF documents from R markdown
     - To install:
