@@ -3,6 +3,7 @@ A guide of R markdown can be found in [R Markdown Cookbook](https://bookdown.org
 
 - The R markdown document contains a combination of YAML (metadata), text (narratives), and code chunks.
 
+## Installation
 To start developing nicely formatted documents in R markdown, there is a few things need to be installed:
 
 1. R ([R Core Team 2022](https://bookdown.org/yihui/rmarkdown-cookbook/installation.html#ref-R-base)) and Rstudio ([https://www.rstudio.com](https://www.rstudio.com/))
@@ -22,11 +23,11 @@ To check if Pandoc is installed, use `rmarkdown::find_pandoc()`
         ```
         
 
-How does it work with PDF documents generated from R markdown?
+## How does it work with PDF documents generated from R markdown?
 
 When R Markdown is converted to PDF, knitr converts R mardown file to Markdown; Pandoc converts Markdown and any parameters specified within the YAML frontmatter (e.g., `title`, `author`, and `date`) to an intermediate LaTeX document. The R package **tinytex,** then, compiles the LaTeX documents to PDF.
 
-Components of an R Markdown
+## Components of an R Markdown
 
 1. **YAML metadata**: is used to customize the document format. It contains information that can affect the code, content, and the rendering process. More information on [YAML metadata block]([https://pandoc.org/MANUAL.html#extension-yaml_metadata_block](https://pandoc.org/MANUAL.html#extension-yaml_metadata_block)). 
     
