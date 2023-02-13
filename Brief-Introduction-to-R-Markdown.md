@@ -72,9 +72,7 @@ When R Markdown is converted to PDF, knitr converts R mardown file to Markdown; 
         ```
         
     - options for each code chunk: users can also specify options for individual code chunks as needed. The most used options
-        - **the size for figures**
-            
-            [https://bookdown.org/yihui/rmarkdown-cookbook/figure-size.html](https://bookdown.org/yihui/rmarkdown-cookbook/figure-size.html))
+        - [**the size for figures**](https://bookdown.org/yihui/rmarkdown-cookbook/figure-size.html)
             
             Although there are a few different ways to change figure sizes, the best way is with `fig.width = 6` and `fig.height = 4` (units in inches). This command also changes the size of the figure when the user runs the code within Rstudio so that you can get a glimpse of what the figure will look like in the redered document. The other options will only show the figure with the dimensions you set in the document, but not in Rstudio.
             
