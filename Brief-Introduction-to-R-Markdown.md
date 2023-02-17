@@ -45,6 +45,19 @@ When R Markdown is converted to PDF, knitr converts R mardown file to Markdown; 
     - **Preamble for LaTeX**
         - preamble is a place in a LaTeX document where users load certain LaTeX packages and set certain options (for formatting the layout of the document) if necessary
         - for PSRC document-maker, we have different layouts for different types of document  you are working on. The codes for these layouts are stored in a `.tex` file specified in `in_header:` within the YAML metadata block.
+       - Working with LaTeX packages: Just like R, many packages are also available in LaTex. In the preamble for PSRC document-maker, many LaTex packages are called to create the document template (e.g. `fancyhdr` for making the header and footer, ragged2e for left-aligning the text). The packages are either already installed along with the tinyTex, or will be installed automatically when you first compile. However, there may be times that the packages couldn't be identified automatically, such as the package `datetime`. In these cases, users can manually install the package by typing `tinytex::tlmgr_install('datetime')` in the Rstudio console.
+       - To add a LaTeX packages: there is a lot of other LaTeX packages out there that users can apply to customize the document. A quick way to list extra packages is adding `extra_dependencies:` under `pdf_document:` in the YAML metadata block like the following. The `subfig` LaTeX package allows users to create subfigures.
+         ```yaml
+         ---
+         output:
+           pdf_document:
+             latex_engine: lualatex
+             includes:
+               in_header: trend_format_hts.tex # LaTeX code in preamble
+             extra_dependencies: "subfig"
+         fontsize: 12pt
+         ---
+         ```
 2. **Narrative**: is the written text in the document. The text can simply be written in **the Markdown syntax** as in any text editor. But R markdown also allows some code embedded in the text to reference the analysis. More information see: [https://bookdown.org/yihui/rmarkdown-cookbook/document-elements.html#document-elements](https://bookdown.org/yihui/rmarkdown-cookbook/document-elements.html#document-elements)
     - In addition, users can also embed LaTeX codes within the narrative for specific formatting needs
 3. **Code chunks**: Starting with ```` ```{} ```` and ending with ```` ``` ````, users can write codes in code chunks. In PSRC document-maker, the code chunks are mainly used to insert plots produced with R (and psrcplot) into the document. Users can also customize the behavior and output of code chunks through [chunk options]([https://bookdown.org/yihui/rmarkdown-cookbook/chunk-options.html#chunk-options](https://bookdown.org/yihui/rmarkdown-cookbook/chunk-options.html#chunk-options)) within the curly brackets `{}`. 
@@ -84,3 +97,4 @@ When R Markdown is converted to PDF, knitr converts R mardown file to Markdown; 
              geom_col()
             ```
             ````
+
